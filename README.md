@@ -1,6 +1,6 @@
 # WorldMind
 
-Official code repository for **WorldMind: Decoupled Game World Model for State-Aware NPC Behavior**.
+Official code repository for **WorldMind: Decoupled Game World Model for State-Aware NPC Behavior** (AAAI 2027).
 
 [Zhiyang Deng](https://teawhite.cn/)<sup>1,2,†</sup>, Boran Zhang<sup>1,†</sup>, [Danze Chen](https://danzer1xxxxchan.github.io/)<sup>1,2,†</sup>, [Yeying Jin](https://jinyeying.github.io/)<sup>1,2,‡,*</sup>
 
@@ -8,7 +8,7 @@ Official code repository for **WorldMind: Decoupled Game World Model for State-A
 
 <sup>†</sup>Work done during research internships at Tencent · <sup>‡</sup>Project lead · <sup>*</sup>Corresponding author
 
-[**Paper**](https://arxiv.org/abs/2608.21439) · [**Project page**](https://teawhite.cn/WorldMind/)
+[**Paper**](https://arxiv.org/abs/2608.21439) · [**Project page**](https://yeyinglab.github.io/WorldMind/)
 
 
 
